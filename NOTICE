@@ -1,0 +1,10 @@
+Local Codex HUD
+
+The MCP stdio implementation in statusline.py adapts the Python starter
+from OpenAI Codex under the Apache License, Version 2.0 (LICENSE-OpenAI).
+Local changes include isolated imports, thread metrics, agent activity
+and links to read-only session details.
+
+OpenAI Codex
+Copyright 2025 OpenAI
+https://github.com/openai/codex/blob/def35dcf1e9d26e96d542cbe87d9db15d088cb6b/codex-rs/skills/src/assets/samples/create-statusline/assets/statusline.py

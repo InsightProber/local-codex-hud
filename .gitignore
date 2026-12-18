@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.venv/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+NO_LINKS
+.codex/
+*.sqlite*
+*.jsonl
+config*.toml
+.env
